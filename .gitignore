@@ -1,0 +1,19 @@
+# File konfigurasi lokal/hosting
+config.php
+
+# Backup / export / arsip
+*.zip
+*.rar
+*.7z
+*.sql.bak
+*.backup
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# File sementara
+*.log
+*.tmp
